@@ -46,3 +46,16 @@ Each edge is represented by each index to its array element:
 Graphically:
 
 ![photo apr 02 20 46 56](https://cloud.githubusercontent.com/assets/4232207/14226160/98d02234-f914-11e5-8d5a-a0d256ad0777.jpg)
+
+
+This module also provides `Mst.solve_clustering`, works as below:
+
+```
+Mst.solve_clustering(@points, @distance_function, 3) == [[0, 2, 3, 4, 1], [5, 8], [6, 7]]
+```
+
+Note that _threshold_ for clustering is given by 3rd argument of the function.
+
+Graphically:
+
+![photo apr 05 02 10 23](https://cloud.githubusercontent.com/assets/4232207/14256401/da4568a8-fad3-11e5-970a-afdf5ea82ce2.jpg)
