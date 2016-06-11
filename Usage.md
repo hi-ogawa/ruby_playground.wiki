@@ -42,7 +42,7 @@ Then, `Mst.solve` returns tree edge relation:
 Mst.solve(@points, @distance_function) == [nil, 4, 0, 2, 3, 3, 5, 6, 5]
 ```
 
-This array represents:
+Each eadge is reperesented by each index to its array element:
 
 ```
    0, 1, 2, 3, 4, 5, 6, 7, 8      <- from (array index)
