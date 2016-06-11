@@ -1,5 +1,3 @@
-### MST (Minimum Spanning Tree)
-
 This example is from [`mst_spec.rb`](https://github.com/hi-ogawa/ruby_playground/blob/master/spec/hiogawa_playground/mst_spec.rb)
 
 Given a graph below:
