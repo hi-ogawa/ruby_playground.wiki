@@ -8,7 +8,7 @@ This example is from [`tsp_spec.rb`](https://github.com/hi-ogawa/ruby_playground
 
 Given a graph below:
 
-```
+```ruby
 #    +----------+
 #  4 | . .    . |
 #  3 |       .  |
