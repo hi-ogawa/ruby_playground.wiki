@@ -30,7 +30,7 @@ Given a graph below:
 end
 ```
 
-Then, `Mst.solve` returns tree edge relation:
+Then, `Mst.solve` returns a tree edge relation:
 
 ```
 Mst.solve(@points, @distance_function) == [nil, 4, 0, 2, 3, 3, 5, 6, 5]
