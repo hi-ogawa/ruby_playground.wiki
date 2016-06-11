@@ -40,7 +40,7 @@ Graphically:
 
 ![photo apr 03 05 09 06 1](https://cloud.githubusercontent.com/assets/4232207/14228835/78bfe612-f95c-11e5-8284-d9a3ec08ddf3.jpg)
 
-This module also provides `Tsp.solve_path` which you can fix start/end vertex. See below:
+This module also provides `Tsp.solve_path` which you can fix start/end verteces. See below:
 
 ```
 Tsp.solve_path(@points, @distance_function, 1, 6) == [1, 4, 2, 0, 3, 5, 8, 7, 6]
