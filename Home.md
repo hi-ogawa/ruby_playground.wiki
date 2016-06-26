@@ -1,1 +1,2 @@
-
+- TSP: https://github.com/hi-ogawa/ruby_playground/wiki/TSP-(Travel-Salesman-Problem)
+- MST: https://github.com/hi-ogawa/ruby_playground/wiki/MST-(Minimum-Spanning-Tree)
